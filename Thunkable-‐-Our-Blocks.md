@@ -40,5 +40,21 @@ Data is stored in nested nodes, with the first node being the largest. In our ca
 
 The code blocks for changing the specific user profile attributes also are in accordance with the data structure of the data base.
 
+# List Screen
+
+[[https://github.com/evano811/Group25-2.0/blob/main/img/Screens/ListScreenUI.jpg]]
+
+# List Screen Blocks
+
+[[https://github.com/evano811/Group25-2.0/blob/main/img/Screens/ListScreenBlocks.jpg]]
+
+# Add Events Screen
+
+[[https://github.com/evano811/Group25-2.0/blob/main/img/Screens/AddEventsScreen.jpg]]
+
+# Add Events Screen Blocks
+
+[[https://github.com/evano811/Group25-2.0/blob/main/img/Screens/AddEventsBlocks.jpg]]
+
 
 
