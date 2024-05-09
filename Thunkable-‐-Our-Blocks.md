@@ -29,6 +29,9 @@
 
 [[https://github.com/evano811/Group25-2.0/blob/main/img/Screens/ProfileBlocks.jpg]]
 
+First screenshot of Profile Screen Blocks shows the major data structure in database for storing profile data.
+Data is stored in nested nodes, with the first node being the largest. In our case, Users/ is the first node, which can then be broken down further into General/userID/ and then the specific profile attribute such as name/ or school/. If it is the case that it is the first time a user loads, all attributes are set to null.
+
 [[https://github.com/evano811/Group25-2.0/blob/main/img/Screens/ProfileScreenUI2.jpg]]
 
 [[https://github.com/evano811/Group25-2.0/blob/main/img/Screens/ProfileScreenUI3.jpg]]
